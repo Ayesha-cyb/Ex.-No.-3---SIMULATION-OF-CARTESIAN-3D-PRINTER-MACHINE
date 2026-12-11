@@ -48,7 +48,7 @@
 <img width="428" height="581" alt="image" src="https://github.com/user-attachments/assets/544f702c-2114-421a-8a64-835d4bfc4590" />
 
 ## OUTPUT
-<img width="428" height="581" alt="image" src="https://github.com/user-attachments/assets/1ccf7c57-beb8-46d7-beb7-4f274af0bd2a" />
+<img width="656" height="472" alt="image" src="https://github.com/user-attachments/assets/79bd3d9c-6663-483f-b496-41d319d45f6e" />
 
 ### Name: Ayesha Sithika T
 ### Register Number: 26017739
